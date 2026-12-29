@@ -1,6 +1,6 @@
 # Análise de Fraude em Cartões de Crédito e Análise Financeira
 
-## Sobre o Projeto
+# Sobre o Projeto
 
 Este projeto tem como objetivo analisar transações de cartões de crédito e identificar padrões associados a possíveis fraudes.
 
