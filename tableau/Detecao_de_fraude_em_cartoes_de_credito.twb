@@ -1,0 +1,2586 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20263.26.1022.1645                               -->
+<workbook _.fcp.WorkbookFingerprinting.true...author-id='c990736fac1fe293f784c1bba8a556b08c157404b1e397a4abb1936c091a44fe' _.fcp.WorkbookFingerprinting.true...creator-author-id='c990736fac1fe293f784c1bba8a556b08c157404b1e397a4abb1936c091a44fe' _.fcp.WorkbookFingerprinting.true...creator-license-type='free' _.fcp.WorkbookFingerprinting.true...creator-machine-id='ba2cee345b8ae93c56fc4231c05e58e297c966f8179dc8dc076e345e4c6ec4d8' _.fcp.WorkbookFingerprinting.true...license-type='free' _.fcp.WorkbookFingerprinting.true...machine-id='ba2cee345b8ae93c56fc4231c05e58e297c966f8179dc8dc076e345e4c6ec4d8' original-version='18.1' source-build='2026.3.0 (20263.26.1022.1645)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelSharedDimensions />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <WindowsPersistSimpleIdentifiers />
+    <_.fcp.WorkbookFingerprinting.true...WorkbookFingerprinting />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='kpis_financeiros' inline='true' name='federated.1uwl81q0ehq6te15po8e011t18ri' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='kpis_financeiros' name='textscan.0fyp4e41ug6xok1crpbei1jyq7t8'>
+            <connection class='textscan' directory='C:/Users/Gonçalo/Desktop/AD/credit-card-fraud-analysis/data/cleaned' filename='kpis_financeiros.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.0fyp4e41ug6xok1crpbei1jyq7t8' name='kpis_financeiros.csv' table='[kpis_financeiros#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='pt_PT'>
+            <column datatype='string' name='KPI' ordinal='0' />
+            <column datatype='real' name='Valor' ordinal='1' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[kpis_financeiros.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;pt_PT&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;€&quot;</attribute>
+              <attribute datatype='string' name='decimal-char'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;pt_PT&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+              <attribute datatype='string' name='thousands-char'>&quot; &quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>KPI</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[KPI]</local-name>
+            <parent-name>[kpis_financeiros.csv]</parent-name>
+            <remote-alias>KPI</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LPT_RPT' />
+            <object-id>[kpis_financeiros.csv_DD33CF42BE9E4CCFAA4C4EFC471EA6D0]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Valor</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Valor]</local-name>
+            <parent-name>[kpis_financeiros.csv]</parent-name>
+            <remote-alias>Valor</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[kpis_financeiros.csv_DD33CF42BE9E4CCFAA4C4EFC471EA6D0]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='kpis_financeiros.csv' datatype='table' name='[__tableau_internal_object_id__].[kpis_financeiros.csv_DD33CF42BE9E4CCFAA4C4EFC471EA6D0]' role='measure' type='quantitative' />
+      <layout common-percentage='1' dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' user-set-layout-v2='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;Portugal&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='kpis_financeiros.csv' id='kpis_financeiros.csv_DD33CF42BE9E4CCFAA4C4EFC471EA6D0'>
+            <properties context=''>
+              <relation connection='textscan.0fyp4e41ug6xok1crpbei1jyq7t8' name='kpis_financeiros.csv' table='[kpis_financeiros#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='pt_PT'>
+                  <column datatype='string' name='KPI' ordinal='0' />
+                  <column datatype='real' name='Valor' ordinal='1' />
+                </columns>
+              </relation>
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='analise_horaria' inline='true' name='federated.1dft7go0zjxky019yerny1c8qeq0' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='analise_horaria' name='textscan.0x6s2ec090alm2116dzrk16pds0a'>
+            <connection class='textscan' directory='C:/Users/Gonçalo/Desktop/AD/credit-card-fraud-analysis/data/cleaned' filename='analise_horaria.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.0x6s2ec090alm2116dzrk16pds0a' name='analise_horaria.csv' table='[analise_horaria#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='pt_PT'>
+            <column datatype='integer' name='Hour' ordinal='0' />
+            <column datatype='integer' name='Total_transacoes' ordinal='1' />
+            <column datatype='integer' name='Total_fraudes' ordinal='2' />
+            <column datatype='real' name='Taxa_Fraude' ordinal='3' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[analise_horaria.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;pt_PT&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;€&quot;</attribute>
+              <attribute datatype='string' name='decimal-char'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;pt_PT&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+              <attribute datatype='string' name='thousands-char'>&quot; &quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Hour</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Hour]</local-name>
+            <parent-name>[analise_horaria.csv]</parent-name>
+            <remote-alias>Hour</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[analise_horaria.csv_B544B73D9CF549B4B0D8D1EAE629DF97]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Total_transacoes</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Total_transacoes]</local-name>
+            <parent-name>[analise_horaria.csv]</parent-name>
+            <remote-alias>Total_transacoes</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[analise_horaria.csv_B544B73D9CF549B4B0D8D1EAE629DF97]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Total_fraudes</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Total_fraudes]</local-name>
+            <parent-name>[analise_horaria.csv]</parent-name>
+            <remote-alias>Total_fraudes</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[analise_horaria.csv_B544B73D9CF549B4B0D8D1EAE629DF97]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Taxa_Fraude</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Taxa_Fraude]</local-name>
+            <parent-name>[analise_horaria.csv]</parent-name>
+            <remote-alias>Taxa_Fraude</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[analise_horaria.csv_B544B73D9CF549B4B0D8D1EAE629DF97]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Taxa Fraude' datatype='real' name='[Taxa_Fraude]' role='measure' type='quantitative' />
+      <column caption='Total fraudes' datatype='integer' name='[Total_fraudes]' role='measure' type='quantitative' />
+      <column caption='Total transacoes' datatype='integer' name='[Total_transacoes]' role='measure' type='quantitative' />
+      <column caption='analise_horaria.csv' datatype='table' name='[__tableau_internal_object_id__].[analise_horaria.csv_B544B73D9CF549B4B0D8D1EAE629DF97]' role='measure' type='quantitative' />
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;Portugal&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='analise_horaria.csv' id='analise_horaria.csv_B544B73D9CF549B4B0D8D1EAE629DF97'>
+            <properties context=''>
+              <relation connection='textscan.0x6s2ec090alm2116dzrk16pds0a' name='analise_horaria.csv' table='[analise_horaria#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='pt_PT'>
+                  <column datatype='integer' name='Hour' ordinal='0' />
+                  <column datatype='integer' name='Total_transacoes' ordinal='1' />
+                  <column datatype='integer' name='Total_fraudes' ordinal='2' />
+                  <column datatype='real' name='Taxa_Fraude' ordinal='3' />
+                </columns>
+              </relation>
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='comparacao_modelos' inline='true' name='federated.0eoc6lc0tqsl891d64c6s0p0kmys' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='comparacao_modelos' name='textscan.02iuxd11gus7k11fjtg7q1p9g7tp'>
+            <connection class='textscan' directory='C:/Users/Gonçalo/Desktop/AD/credit-card-fraud-analysis/data/cleaned' filename='comparacao_modelos.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation type='collection'>
+          <relation connection='textscan.02iuxd11gus7k11fjtg7q1p9g7tp' name='analise_horaria.csv' table='[analise_horaria#csv]' type='table'>
+            <columns character-set='UTF-8' header='yes' locale='pt_PT'>
+              <column datatype='integer' name='Hour' ordinal='0' />
+              <column datatype='integer' name='Total_transacoes' ordinal='1' />
+              <column datatype='integer' name='Total_fraudes' ordinal='2' />
+              <column datatype='real' name='Taxa_Fraude' ordinal='3' />
+            </columns>
+          </relation>
+          <relation connection='textscan.02iuxd11gus7k11fjtg7q1p9g7tp' name='comparacao_modelos.csv' table='[comparacao_modelos#csv]' type='table'>
+            <columns character-set='UTF-8' header='yes' locale='pt_PT' separator=';'>
+              <column datatype='string' name='Modelo' ordinal='0' />
+              <column datatype='real' name='Threshold' ordinal='1' />
+              <column datatype='real' name='Precision' ordinal='2' />
+              <column datatype='real' name='Recall' ordinal='3' />
+              <column datatype='real' name='F1-score' ordinal='4' />
+            </columns>
+          </relation>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[analise_horaria.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;pt_PT&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;€&quot;</attribute>
+              <attribute datatype='string' name='decimal-char'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;pt_PT&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+              <attribute datatype='string' name='thousands-char'>&quot; &quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[comparacao_modelos.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;pt_PT&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;€&quot;</attribute>
+              <attribute datatype='string' name='decimal-char'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;;&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;pt_PT&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+              <attribute datatype='string' name='thousands-char'>&quot; &quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Hour</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Hour]</local-name>
+            <parent-name>[analise_horaria.csv]</parent-name>
+            <remote-alias>Hour</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[analise_horaria.csv_6ACC5814A7B146D8A3F28A693291A8E6]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Total_transacoes</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Total_transacoes]</local-name>
+            <parent-name>[analise_horaria.csv]</parent-name>
+            <remote-alias>Total_transacoes</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[analise_horaria.csv_6ACC5814A7B146D8A3F28A693291A8E6]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Total_fraudes</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Total_fraudes]</local-name>
+            <parent-name>[analise_horaria.csv]</parent-name>
+            <remote-alias>Total_fraudes</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[analise_horaria.csv_6ACC5814A7B146D8A3F28A693291A8E6]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Taxa_Fraude</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Taxa_Fraude]</local-name>
+            <parent-name>[analise_horaria.csv]</parent-name>
+            <remote-alias>Taxa_Fraude</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[analise_horaria.csv_6ACC5814A7B146D8A3F28A693291A8E6]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Modelo</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Modelo]</local-name>
+            <parent-name>[comparacao_modelos.csv]</parent-name>
+            <remote-alias>Modelo</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LPT_RPT' />
+            <object-id>[comparacao_modelos.csv_348CFD85242A47A4AED2A7EDA25029AD]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Threshold</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Threshold]</local-name>
+            <parent-name>[comparacao_modelos.csv]</parent-name>
+            <remote-alias>Threshold</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[comparacao_modelos.csv_348CFD85242A47A4AED2A7EDA25029AD]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Precision</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Precision]</local-name>
+            <parent-name>[comparacao_modelos.csv]</parent-name>
+            <remote-alias>Precision</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[comparacao_modelos.csv_348CFD85242A47A4AED2A7EDA25029AD]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Recall</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Recall]</local-name>
+            <parent-name>[comparacao_modelos.csv]</parent-name>
+            <remote-alias>Recall</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[comparacao_modelos.csv_348CFD85242A47A4AED2A7EDA25029AD]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>F1-score</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[F1-score]</local-name>
+            <parent-name>[comparacao_modelos.csv]</parent-name>
+            <remote-alias>F1-score</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[comparacao_modelos.csv_348CFD85242A47A4AED2A7EDA25029AD]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Modelo1' datatype='string' name='[Modelo]' role='dimension' type='nominal' />
+      <column caption='Taxa Fraude' datatype='real' name='[Taxa_Fraude]' role='measure' type='quantitative' />
+      <column caption='Total fraudes' datatype='integer' name='[Total_fraudes]' role='measure' type='quantitative' />
+      <column caption='Total transacoes' datatype='integer' name='[Total_transacoes]' role='measure' type='quantitative' />
+      <column caption='analise_horaria.csv' datatype='table' name='[__tableau_internal_object_id__].[analise_horaria.csv_6ACC5814A7B146D8A3F28A693291A8E6]' role='measure' type='quantitative' />
+      <column caption='comparacao_modelos.csv' datatype='table' name='[__tableau_internal_object_id__].[comparacao_modelos.csv_348CFD85242A47A4AED2A7EDA25029AD]' role='measure' type='quantitative' />
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;Portugal&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='analise_horaria.csv' id='analise_horaria.csv_6ACC5814A7B146D8A3F28A693291A8E6'>
+            <properties context=''>
+              <relation connection='textscan.02iuxd11gus7k11fjtg7q1p9g7tp' name='analise_horaria.csv' table='[analise_horaria#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='pt_PT'>
+                  <column datatype='integer' name='Hour' ordinal='0' />
+                  <column datatype='integer' name='Total_transacoes' ordinal='1' />
+                  <column datatype='integer' name='Total_fraudes' ordinal='2' />
+                  <column datatype='real' name='Taxa_Fraude' ordinal='3' />
+                </columns>
+              </relation>
+            </properties>
+          </object>
+          <object caption='comparacao_modelos.csv' id='comparacao_modelos.csv_348CFD85242A47A4AED2A7EDA25029AD'>
+            <properties context=''>
+              <relation connection='textscan.02iuxd11gus7k11fjtg7q1p9g7tp' name='comparacao_modelos.csv' table='[comparacao_modelos#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='pt_PT' separator=';'>
+                  <column datatype='string' name='Modelo' ordinal='0' />
+                  <column datatype='real' name='Threshold' ordinal='1' />
+                  <column datatype='real' name='Precision' ordinal='2' />
+                  <column datatype='real' name='Recall' ordinal='3' />
+                  <column datatype='real' name='F1-score' ordinal='4' />
+                </columns>
+              </relation>
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='creditcard_cleaned' inline='true' name='federated.07oyntq0w4ils710y8efy01msc8c' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='creditcard_cleaned' name='textscan.0jm9jyc0q20ipx1685gj40gy29vv'>
+            <connection class='textscan' directory='C:/Users/Gonçalo/Desktop/AD/credit-card-fraud-analysis/data/cleaned' filename='creditcard_cleaned.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.0jm9jyc0q20ipx1685gj40gy29vv' name='creditcard_cleaned.csv' table='[creditcard_cleaned#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='pt_PT'>
+            <column datatype='real' name='Time' ordinal='0' />
+            <column datatype='real' name='V1' ordinal='1' />
+            <column datatype='real' name='V2' ordinal='2' />
+            <column datatype='real' name='V3' ordinal='3' />
+            <column datatype='real' name='V4' ordinal='4' />
+            <column datatype='real' name='V5' ordinal='5' />
+            <column datatype='real' name='V6' ordinal='6' />
+            <column datatype='real' name='V7' ordinal='7' />
+            <column datatype='real' name='V8' ordinal='8' />
+            <column datatype='real' name='V9' ordinal='9' />
+            <column datatype='real' name='V10' ordinal='10' />
+            <column datatype='real' name='V11' ordinal='11' />
+            <column datatype='real' name='V12' ordinal='12' />
+            <column datatype='real' name='V13' ordinal='13' />
+            <column datatype='real' name='V14' ordinal='14' />
+            <column datatype='real' name='V15' ordinal='15' />
+            <column datatype='real' name='V16' ordinal='16' />
+            <column datatype='real' name='V17' ordinal='17' />
+            <column datatype='real' name='V18' ordinal='18' />
+            <column datatype='real' name='V19' ordinal='19' />
+            <column datatype='real' name='V20' ordinal='20' />
+            <column datatype='real' name='V21' ordinal='21' />
+            <column datatype='real' name='V22' ordinal='22' />
+            <column datatype='real' name='V23' ordinal='23' />
+            <column datatype='real' name='V24' ordinal='24' />
+            <column datatype='real' name='V25' ordinal='25' />
+            <column datatype='real' name='V26' ordinal='26' />
+            <column datatype='real' name='V27' ordinal='27' />
+            <column datatype='real' name='V28' ordinal='28' />
+            <column datatype='real' name='Amount' ordinal='29' />
+            <column datatype='integer' name='Class' ordinal='30' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[creditcard_cleaned.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;pt_PT&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;€&quot;</attribute>
+              <attribute datatype='string' name='decimal-char'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;pt_PT&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+              <attribute datatype='string' name='thousands-char'>&quot; &quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Time</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Time]</local-name>
+            <parent-name>[creditcard_cleaned.csv]</parent-name>
+            <remote-alias>Time</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[creditcard_cleaned.csv_B7CB5E3C44F245A69808E35819E5563E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>V1</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[V1]</local-name>
+            <parent-name>[creditcard_cleaned.csv]</parent-name>
+            <remote-alias>V1</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[creditcard_cleaned.csv_B7CB5E3C44F245A69808E35819E5563E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>V2</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[V2]</local-name>
+            <parent-name>[creditcard_cleaned.csv]</parent-name>
+            <remote-alias>V2</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[creditcard_cleaned.csv_B7CB5E3C44F245A69808E35819E5563E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>V3</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[V3]</local-name>
+            <parent-name>[creditcard_cleaned.csv]</parent-name>
+            <remote-alias>V3</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[creditcard_cleaned.csv_B7CB5E3C44F245A69808E35819E5563E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>V4</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[V4]</local-name>
+            <parent-name>[creditcard_cleaned.csv]</parent-name>
+            <remote-alias>V4</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[creditcard_cleaned.csv_B7CB5E3C44F245A69808E35819E5563E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>V5</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[V5]</local-name>
+            <parent-name>[creditcard_cleaned.csv]</parent-name>
+            <remote-alias>V5</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[creditcard_cleaned.csv_B7CB5E3C44F245A69808E35819E5563E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>V6</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[V6]</local-name>
+            <parent-name>[creditcard_cleaned.csv]</parent-name>
+            <remote-alias>V6</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[creditcard_cleaned.csv_B7CB5E3C44F245A69808E35819E5563E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>V7</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[V7]</local-name>
+            <parent-name>[creditcard_cleaned.csv]</parent-name>
+            <remote-alias>V7</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[creditcard_cleaned.csv_B7CB5E3C44F245A69808E35819E5563E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>V8</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[V8]</local-name>
+            <parent-name>[creditcard_cleaned.csv]</parent-name>
+            <remote-alias>V8</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[creditcard_cleaned.csv_B7CB5E3C44F245A69808E35819E5563E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>V9</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[V9]</local-name>
+            <parent-name>[creditcard_cleaned.csv]</parent-name>
+            <remote-alias>V9</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[creditcard_cleaned.csv_B7CB5E3C44F245A69808E35819E5563E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>V10</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[V10]</local-name>
+            <parent-name>[creditcard_cleaned.csv]</parent-name>
+            <remote-alias>V10</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[creditcard_cleaned.csv_B7CB5E3C44F245A69808E35819E5563E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>V11</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[V11]</local-name>
+            <parent-name>[creditcard_cleaned.csv]</parent-name>
+            <remote-alias>V11</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[creditcard_cleaned.csv_B7CB5E3C44F245A69808E35819E5563E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>V12</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[V12]</local-name>
+            <parent-name>[creditcard_cleaned.csv]</parent-name>
+            <remote-alias>V12</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[creditcard_cleaned.csv_B7CB5E3C44F245A69808E35819E5563E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>V13</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[V13]</local-name>
+            <parent-name>[creditcard_cleaned.csv]</parent-name>
+            <remote-alias>V13</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[creditcard_cleaned.csv_B7CB5E3C44F245A69808E35819E5563E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>V14</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[V14]</local-name>
+            <parent-name>[creditcard_cleaned.csv]</parent-name>
+            <remote-alias>V14</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[creditcard_cleaned.csv_B7CB5E3C44F245A69808E35819E5563E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>V15</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[V15]</local-name>
+            <parent-name>[creditcard_cleaned.csv]</parent-name>
+            <remote-alias>V15</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[creditcard_cleaned.csv_B7CB5E3C44F245A69808E35819E5563E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>V16</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[V16]</local-name>
+            <parent-name>[creditcard_cleaned.csv]</parent-name>
+            <remote-alias>V16</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[creditcard_cleaned.csv_B7CB5E3C44F245A69808E35819E5563E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>V17</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[V17]</local-name>
+            <parent-name>[creditcard_cleaned.csv]</parent-name>
+            <remote-alias>V17</remote-alias>
+            <ordinal>17</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[creditcard_cleaned.csv_B7CB5E3C44F245A69808E35819E5563E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>V18</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[V18]</local-name>
+            <parent-name>[creditcard_cleaned.csv]</parent-name>
+            <remote-alias>V18</remote-alias>
+            <ordinal>18</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[creditcard_cleaned.csv_B7CB5E3C44F245A69808E35819E5563E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>V19</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[V19]</local-name>
+            <parent-name>[creditcard_cleaned.csv]</parent-name>
+            <remote-alias>V19</remote-alias>
+            <ordinal>19</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[creditcard_cleaned.csv_B7CB5E3C44F245A69808E35819E5563E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>V20</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[V20]</local-name>
+            <parent-name>[creditcard_cleaned.csv]</parent-name>
+            <remote-alias>V20</remote-alias>
+            <ordinal>20</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[creditcard_cleaned.csv_B7CB5E3C44F245A69808E35819E5563E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>V21</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[V21]</local-name>
+            <parent-name>[creditcard_cleaned.csv]</parent-name>
+            <remote-alias>V21</remote-alias>
+            <ordinal>21</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[creditcard_cleaned.csv_B7CB5E3C44F245A69808E35819E5563E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>V22</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[V22]</local-name>
+            <parent-name>[creditcard_cleaned.csv]</parent-name>
+            <remote-alias>V22</remote-alias>
+            <ordinal>22</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[creditcard_cleaned.csv_B7CB5E3C44F245A69808E35819E5563E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>V23</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[V23]</local-name>
+            <parent-name>[creditcard_cleaned.csv]</parent-name>
+            <remote-alias>V23</remote-alias>
+            <ordinal>23</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[creditcard_cleaned.csv_B7CB5E3C44F245A69808E35819E5563E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>V24</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[V24]</local-name>
+            <parent-name>[creditcard_cleaned.csv]</parent-name>
+            <remote-alias>V24</remote-alias>
+            <ordinal>24</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[creditcard_cleaned.csv_B7CB5E3C44F245A69808E35819E5563E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>V25</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[V25]</local-name>
+            <parent-name>[creditcard_cleaned.csv]</parent-name>
+            <remote-alias>V25</remote-alias>
+            <ordinal>25</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[creditcard_cleaned.csv_B7CB5E3C44F245A69808E35819E5563E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>V26</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[V26]</local-name>
+            <parent-name>[creditcard_cleaned.csv]</parent-name>
+            <remote-alias>V26</remote-alias>
+            <ordinal>26</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[creditcard_cleaned.csv_B7CB5E3C44F245A69808E35819E5563E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>V27</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[V27]</local-name>
+            <parent-name>[creditcard_cleaned.csv]</parent-name>
+            <remote-alias>V27</remote-alias>
+            <ordinal>27</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[creditcard_cleaned.csv_B7CB5E3C44F245A69808E35819E5563E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>V28</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[V28]</local-name>
+            <parent-name>[creditcard_cleaned.csv]</parent-name>
+            <remote-alias>V28</remote-alias>
+            <ordinal>28</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[creditcard_cleaned.csv_B7CB5E3C44F245A69808E35819E5563E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Amount</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Amount]</local-name>
+            <parent-name>[creditcard_cleaned.csv]</parent-name>
+            <remote-alias>Amount</remote-alias>
+            <ordinal>29</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[creditcard_cleaned.csv_B7CB5E3C44F245A69808E35819E5563E]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Class</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Class]</local-name>
+            <parent-name>[creditcard_cleaned.csv]</parent-name>
+            <remote-alias>Class</remote-alias>
+            <ordinal>30</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[creditcard_cleaned.csv_B7CB5E3C44F245A69808E35819E5563E]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='creditcard_cleaned.csv' datatype='table' name='[__tableau_internal_object_id__].[creditcard_cleaned.csv_B7CB5E3C44F245A69808E35819E5563E]' role='measure' type='quantitative' />
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;Portugal&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='creditcard_cleaned.csv' id='creditcard_cleaned.csv_B7CB5E3C44F245A69808E35819E5563E'>
+            <properties context=''>
+              <relation connection='textscan.0jm9jyc0q20ipx1685gj40gy29vv' name='creditcard_cleaned.csv' table='[creditcard_cleaned#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='pt_PT'>
+                  <column datatype='real' name='Time' ordinal='0' />
+                  <column datatype='real' name='V1' ordinal='1' />
+                  <column datatype='real' name='V2' ordinal='2' />
+                  <column datatype='real' name='V3' ordinal='3' />
+                  <column datatype='real' name='V4' ordinal='4' />
+                  <column datatype='real' name='V5' ordinal='5' />
+                  <column datatype='real' name='V6' ordinal='6' />
+                  <column datatype='real' name='V7' ordinal='7' />
+                  <column datatype='real' name='V8' ordinal='8' />
+                  <column datatype='real' name='V9' ordinal='9' />
+                  <column datatype='real' name='V10' ordinal='10' />
+                  <column datatype='real' name='V11' ordinal='11' />
+                  <column datatype='real' name='V12' ordinal='12' />
+                  <column datatype='real' name='V13' ordinal='13' />
+                  <column datatype='real' name='V14' ordinal='14' />
+                  <column datatype='real' name='V15' ordinal='15' />
+                  <column datatype='real' name='V16' ordinal='16' />
+                  <column datatype='real' name='V17' ordinal='17' />
+                  <column datatype='real' name='V18' ordinal='18' />
+                  <column datatype='real' name='V19' ordinal='19' />
+                  <column datatype='real' name='V20' ordinal='20' />
+                  <column datatype='real' name='V21' ordinal='21' />
+                  <column datatype='real' name='V22' ordinal='22' />
+                  <column datatype='real' name='V23' ordinal='23' />
+                  <column datatype='real' name='V24' ordinal='24' />
+                  <column datatype='real' name='V25' ordinal='25' />
+                  <column datatype='real' name='V26' ordinal='26' />
+                  <column datatype='real' name='V27' ordinal='27' />
+                  <column datatype='real' name='V28' ordinal='28' />
+                  <column datatype='real' name='Amount' ordinal='29' />
+                  <column datatype='integer' name='Class' ordinal='30' />
+                </columns>
+              </relation>
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='Desempenho dos Modelos de Machine Learning'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#ffffff' fontname='Benton Sans Book'>Comparação de Desempenho dos Modelos</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='comparacao_modelos' name='federated.0eoc6lc0tqsl891d64c6s0p0kmys' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0eoc6lc0tqsl891d64c6s0p0kmys'>
+            <column datatype='real' name='[F1-score]' role='measure' type='quantitative' />
+            <column caption='Modelo1' datatype='string' name='[Modelo]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Precision]' role='measure' type='quantitative' />
+            <column datatype='real' name='[Recall]' role='measure' type='quantitative' />
+            <column-instance column='[Modelo]' derivation='None' name='[none:Modelo:nk]' pivot='key' type='nominal' />
+            <column-instance column='[F1-score]' derivation='Sum' name='[sum:F1-score:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Precision]' derivation='Sum' name='[sum:Precision:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Recall]' derivation='Sum' name='[sum:Recall:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='width' field='[federated.0eoc6lc0tqsl891d64c6s0p0kmys].[sum:Precision:qk]' value='72' />
+            <format attr='width' field='[federated.0eoc6lc0tqsl891d64c6s0p0kmys].[sum:Recall:qk]' value='72' />
+            <format attr='width' field='[federated.0eoc6lc0tqsl891d64c6s0p0kmys].[sum:F1-score:qk]' value='72' />
+            <encoding attr='space' class='0' field='[federated.0eoc6lc0tqsl891d64c6s0p0kmys].[sum:Recall:qk]' field-type='quantitative' max='1.0' min='0.0' range-type='fixed' scope='rows' type='space' />
+            <encoding attr='space' class='0' field='[federated.0eoc6lc0tqsl891d64c6s0p0kmys].[sum:Precision:qk]' field-type='quantitative' max='1.0' min='0.0' range-type='fixed' scope='rows' type='space' />
+            <encoding attr='space' class='0' field='[federated.0eoc6lc0tqsl891d64c6s0p0kmys].[sum:F1-score:qk]' field-type='quantitative' max='1.0' min='0.0' range-type='fixed' scope='rows' type='space' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='width' field='[federated.0eoc6lc0tqsl891d64c6s0p0kmys].[none:Modelo:nk]' value='277' />
+            <format attr='font-weight' data-class='total' scope='rows' value='normal' />
+            <format attr='font-weight' data-class='subtotal' scope='rows' value='normal' />
+            <format attr='text-format' field='[federated.0eoc6lc0tqsl891d64c6s0p0kmys].[sum:Precision:qk]' value='p0%' />
+            <format attr='text-format' field='[federated.0eoc6lc0tqsl891d64c6s0p0kmys].[sum:Recall:qk]' value='p0%' />
+            <format attr='text-format' field='[federated.0eoc6lc0tqsl891d64c6s0p0kmys].[sum:F1-score:qk]' value='p0%' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='font-style' scope='rows' value='normal' />
+            <format attr='font-weight' scope='rows' value='normal' />
+            <format attr='text-format' field='[federated.0eoc6lc0tqsl891d64c6s0p0kmys].[sum:Precision:qk]' value='n#,##0.0;-#,##0.0' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='false' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+          <pane id='1' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.0eoc6lc0tqsl891d64c6s0p0kmys].[sum:Precision:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-align' value='center' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='size' value='0.81259667873382568' />
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-mode' value='all' />
+                <format attr='mark-color' value='#e15759' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+          <pane id='2' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.0eoc6lc0tqsl891d64c6s0p0kmys].[sum:Recall:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='size' value='0.75762432813644409' />
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-color' value='#f1ce63' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+          <pane id='3' selection-relaxation-option='selection-relaxation-allow' y-axis-name='[federated.0eoc6lc0tqsl891d64c6s0p0kmys].[sum:F1-score:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='size' value='0.77961325645446777' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>([federated.0eoc6lc0tqsl891d64c6s0p0kmys].[sum:Precision:qk] + ([federated.0eoc6lc0tqsl891d64c6s0p0kmys].[sum:Recall:qk] + [federated.0eoc6lc0tqsl891d64c6s0p0kmys].[sum:F1-score:qk]))</rows>
+        <cols>[federated.0eoc6lc0tqsl891d64c6s0p0kmys].[none:Modelo:nk]</cols>
+      </table>
+      <simple-id uuid='{37D789B8-96AC-40A4-ABD1-93771141BA76}' />
+    </worksheet>
+    <worksheet name='Montante Total'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#ffffff' fontname='Benton Sans Book'>&lt;</run>
+            <run bold='true' fontalignment='1' fontcolor='#ffffff' fontname='Benton Sans Book'>Sheet Name</run>
+            <run bold='true' fontalignment='1' fontcolor='#ffffff' fontname='Benton Sans Book'>&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='kpis_financeiros' name='federated.1uwl81q0ehq6te15po8e011t18ri' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1uwl81q0ehq6te15po8e011t18ri'>
+            <column datatype='real' name='[Valor]' role='measure' type='quantitative' />
+            <column-instance column='[Valor]' derivation='Sum' name='[sum:Valor:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='font-weight' value='bold' />
+            <format attr='font-size' value='20' />
+            <format attr='color' value='#ffffff' />
+            <format attr='text-format' field='[federated.1uwl81q0ehq6te15po8e011t18ri].[sum:Valor:qk]' value='n#,##0.00&quot; €&quot;;-#,##0.00&quot; €&quot;' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='color' scope='cols' value='#000000' />
+            <format attr='text-format' field='[federated.1uwl81q0ehq6te15po8e011t18ri].[sum:Valor:qk]' value='c#,##0.00&quot; $&quot;;-#,##0.00&quot; $&quot;' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#00007f' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Text' />
+            <encodings>
+              <text column='[federated.1uwl81q0ehq6te15po8e011t18ri].[sum:Valor:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-align' value='center' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{D81FF29A-7279-4264-940C-020D9D8D1AA9}' />
+    </worksheet>
+    <worksheet name='Montante de Fraudes'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#ffffff' fontname='Benton Sans Book'>&lt;</run>
+            <run bold='true' fontalignment='1' fontcolor='#ffffff' fontname='Benton Sans Book'>Sheet Name</run>
+            <run bold='true' fontalignment='1' fontcolor='#ffffff' fontname='Benton Sans Book'>&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='creditcard_cleaned' name='federated.07oyntq0w4ils710y8efy01msc8c' />
+          </datasources>
+          <datasource-dependencies datasource='federated.07oyntq0w4ils710y8efy01msc8c'>
+            <column datatype='real' name='[Amount]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[Class]' role='measure' type='quantitative' />
+            <column-instance column='[Class]' derivation='None' name='[none:Class:ok]' pivot='key' type='ordinal' />
+            <column-instance column='[Amount]' derivation='Sum' name='[sum:Amount:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.07oyntq0w4ils710y8efy01msc8c].[none:Class:ok]'>
+            <groupfilter function='member' level='[none:Class:ok]' member='1' user:ui-domain='relevant' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.07oyntq0w4ils710y8efy01msc8c].[none:Class:ok]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='tick-color' field='[federated.07oyntq0w4ils710y8efy01msc8c].[sum:Amount:qk]' value='#ffffff' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='height' value='19' />
+            <format attr='text-format' field='[federated.07oyntq0w4ils710y8efy01msc8c].[sum:Amount:qk]' value='n#,##0.00&quot; €&quot;;-#,##0.00&quot; €&quot;' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='background-color' field='[federated.07oyntq0w4ils710y8efy01msc8c].[sum:Amount:qk]' value='#ffffff' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='text-format' field='[federated.07oyntq0w4ils710y8efy01msc8c].[sum:Amount:qk]' value='N' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#00007f' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='color' value='#ffffff' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.07oyntq0w4ils710y8efy01msc8c].[sum:Amount:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontname='Benton Sans Book' fontsize='24'>&lt;</run>
+                <run bold='true' fontname='Benton Sans Book' fontsize='24'>[federated.07oyntq0w4ils710y8efy01msc8c].[sum:Amount:qk]</run>
+                <run bold='true' fontname='Benton Sans Book' fontsize='24'>&gt;</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-align' value='center' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minheight' value='-1' />
+                <format attr='maxheight' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{7C2552BD-8261-4B16-8AA9-31775F4583EA}' />
+    </worksheet>
+    <worksheet name='Número de Fraudes'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#ffffff' fontname='Benton Sans Book'>&lt;</run>
+            <run bold='true' fontalignment='1' fontcolor='#ffffff' fontname='Benton Sans Book'>Sheet Name</run>
+            <run bold='true' fontalignment='1' fontcolor='#ffffff' fontname='Benton Sans Book'>&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='kpis_financeiros' name='federated.1uwl81q0ehq6te15po8e011t18ri' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1uwl81q0ehq6te15po8e011t18ri'>
+            <column datatype='string' name='[KPI]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Valor]' role='measure' type='quantitative' />
+            <column-instance column='[KPI]' derivation='None' name='[none:KPI:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Valor]' derivation='Sum' name='[sum:Valor:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1uwl81q0ehq6te15po8e011t18ri].[none:KPI:nk]'>
+            <groupfilter function='member' level='[none:KPI:nk]' member='&quot;Total de Fraudes&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.1uwl81q0ehq6te15po8e011t18ri].[none:KPI:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-align' field='[federated.1uwl81q0ehq6te15po8e011t18ri].[sum:Valor:qk]' value='center' />
+            <format attr='vertical-align' field='[federated.1uwl81q0ehq6te15po8e011t18ri].[sum:Valor:qk]' value='center' />
+            <format attr='text-format' field='[federated.1uwl81q0ehq6te15po8e011t18ri].[sum:Valor:qk]' value='n#,##0;-#,##0' />
+            <format attr='color' value='#ffffff' />
+            <format attr='color' field='[federated.1uwl81q0ehq6te15po8e011t18ri].[sum:Valor:qk]' value='#ffffff' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#00007f' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='color' value='#555555' />
+          </style-rule>
+          <style-rule element='tooltip'>
+            <format attr='background-color' value='#ffffff' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.1uwl81q0ehq6te15po8e011t18ri].[sum:Valor:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontsize='24'>&lt;</run>
+                <run bold='true' fontsize='24'>[federated.1uwl81q0ehq6te15po8e011t18ri].[sum:Valor:qk]</run>
+                <run bold='true' fontsize='24'>&gt;</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{085E98EB-6742-4457-A192-21AD0F55C3F8}' />
+    </worksheet>
+    <worksheet name='Taxa de fraude'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#ffffff' fontname='Benton Sans Book'>&lt;</run>
+            <run bold='true' fontalignment='1' fontcolor='#ffffff' fontname='Benton Sans Book'>Sheet Name</run>
+            <run bold='true' fontalignment='1' fontcolor='#ffffff' fontname='Benton Sans Book'>&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='kpis_financeiros' name='federated.1uwl81q0ehq6te15po8e011t18ri' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1uwl81q0ehq6te15po8e011t18ri'>
+            <column datatype='string' name='[KPI]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Valor]' role='measure' type='quantitative' />
+            <column-instance column='[KPI]' derivation='None' name='[none:KPI:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Valor]' derivation='Sum' name='[sum:Valor:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1uwl81q0ehq6te15po8e011t18ri].[none:KPI:nk]'>
+            <groupfilter function='member' level='[none:KPI:nk]' member='&quot;Taxa de Fraude (\%)&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.1uwl81q0ehq6te15po8e011t18ri].[none:KPI:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-align' field='[federated.1uwl81q0ehq6te15po8e011t18ri].[sum:Valor:qk]' value='center' />
+            <format attr='vertical-align' field='[federated.1uwl81q0ehq6te15po8e011t18ri].[sum:Valor:qk]' value='center' />
+            <format attr='text-format' field='[federated.1uwl81q0ehq6te15po8e011t18ri].[sum:Valor:qk]' value='n#,##0.0000&quot;%&quot;;-#,##0.0000&quot;%&quot;' />
+            <format attr='color' value='#ffffff' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#00007f' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <text column='[federated.1uwl81q0ehq6te15po8e011t18ri].[sum:Valor:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontsize='24'>&lt;</run>
+                <run bold='true' fontsize='24'>[federated.1uwl81q0ehq6te15po8e011t18ri].[sum:Valor:qk]</run>
+                <run bold='true' fontsize='24'>&gt;</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{42D9E591-27C1-4ADC-90B3-CF06CC579BAA}' />
+    </worksheet>
+    <worksheet name='Taxa de fraude por hora'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#ffffff' fontname='Benton Sans Book'>Taxa de Fraude por Hora da Amostra</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='analise_horaria' name='federated.1dft7go0zjxky019yerny1c8qeq0' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1dft7go0zjxky019yerny1c8qeq0'>
+            <column datatype='integer' name='[Hour]' role='measure' type='quantitative' />
+            <column caption='Taxa Fraude' datatype='real' name='[Taxa_Fraude]' role='measure' type='quantitative' />
+            <column-instance column='[Taxa_Fraude]' derivation='Avg' name='[avg:Taxa_Fraude:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Hour]' derivation='None' name='[none:Hour:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.1dft7go0zjxky019yerny1c8qeq0].[none:Hour:qk]' field-type='quantitative' max='50' min='-1' range-type='fixed' scope='cols' type='space' />
+            <encoding attr='space' class='0' field='[federated.1dft7go0zjxky019yerny1c8qeq0].[avg:Taxa_Fraude:qk]' field-type='quantitative' max='1.6976596307714498' min='0.013636712616989344' range-type='fixed' scope='rows' type='space' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='text-format' field='[federated.1dft7go0zjxky019yerny1c8qeq0].[avg:Taxa_Fraude:qk]' value='n#,##0.00&quot;%&quot;;-#,##0.00&quot;%&quot;' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='height-header' value='10' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='text-format' field='[federated.1dft7go0zjxky019yerny1c8qeq0].[avg:Taxa_Fraude:qk]' value='' />
+            <format attr='text-format' field='[federated.1dft7go0zjxky019yerny1c8qeq0].[none:Hour:qk]' value='n#,##0;-#,##0' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane id='3' selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Bar' />
+            <style>
+              <style-rule element='datalabel'>
+                <format attr='color-mode' value='user' />
+                <format attr='font-weight' value='bold' />
+                <format attr='font-style' value='normal' />
+                <format attr='color' value='#000000' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='false' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1dft7go0zjxky019yerny1c8qeq0].[avg:Taxa_Fraude:qk]</rows>
+        <cols>[federated.1dft7go0zjxky019yerny1c8qeq0].[none:Hour:qk]</cols>
+      </table>
+      <simple-id uuid='{2B3F5E44-D640-458B-91A2-3599C8B98ED3}' />
+    </worksheet>
+    <worksheet name='Total de transações'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#ffffff' fontname='Benton Sans Book'>&lt;</run>
+            <run bold='true' fontalignment='1' fontcolor='#ffffff' fontname='Benton Sans Book'>Sheet Name</run>
+            <run bold='true' fontalignment='1' fontcolor='#ffffff' fontname='Benton Sans Book'>&gt;</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='kpis_financeiros' name='federated.1uwl81q0ehq6te15po8e011t18ri' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1uwl81q0ehq6te15po8e011t18ri'>
+            <column datatype='string' name='[KPI]' role='dimension' type='nominal' />
+            <column datatype='real' name='[Valor]' role='measure' type='quantitative' />
+            <column-instance column='[KPI]' derivation='None' name='[none:KPI:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Valor]' derivation='Sum' name='[sum:Valor:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1uwl81q0ehq6te15po8e011t18ri].[none:KPI:nk]'>
+            <groupfilter function='member' level='[none:KPI:nk]' member='&quot;Total de Transacoes&quot;' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.1uwl81q0ehq6te15po8e011t18ri].[none:KPI:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='text-align' field='[federated.1uwl81q0ehq6te15po8e011t18ri].[sum:Valor:qk]' value='center' />
+            <format attr='vertical-align' field='[federated.1uwl81q0ehq6te15po8e011t18ri].[sum:Valor:qk]' value='center' />
+            <format attr='color' value='#ffffff' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='background-color' scope='rows' value='#000000' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#00007f' />
+          </style-rule>
+          <style-rule element='tooltip'>
+            <format attr='background-color' value='#000000' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <encodings>
+              <text column='[federated.1uwl81q0ehq6te15po8e011t18ri].[sum:Valor:qk]' />
+            </encodings>
+            <customized-label>
+              <formatted-text>
+                <run bold='true' fontsize='24'>&lt;</run>
+                <run bold='true' fontsize='24'>[federated.1uwl81q0ehq6te15po8e011t18ri].[sum:Valor:qk]</run>
+                <run bold='true' fontsize='24'>&gt;</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='size' value='2.1988949775695801' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{7DB58A65-8222-406A-8C15-DFA00DBCFD64}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Credit Fraud Detection &amp; Financial Analytics'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#ffffff' fontname='Benton Sans Book' fontsize='20'>Análise de Fraude em Cartões de Crédito e Análise Financeira</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <style>
+        <style-rule element='table'>
+          <format attr='background-color' value='#00007f' />
+        </style-rule>
+      </style>
+      <size maxheight='900' maxwidth='1600' minheight='900' minwidth='1600' sizing-mode='fixed' />
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='51333' id='9' param='vert' type-v2='layout-flow' w='99000' x='500' y='889'>
+            <zone fixed-size='169' h='19667' id='10' is-fixed='true' type-v2='title' w='99000' x='500' y='889'>
+              <zone-style>
+                <format attr='border-color' value='#444444' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='4' />
+              </zone-style>
+            </zone>
+            <zone h='31666' id='7' type-v2='layout-basic' w='99000' x='500' y='20556'>
+              <zone h='31666' id='3' name='Total de transações' w='19500' x='21063' y='20556'>
+                <zone-style>
+                  <format attr='border-color' value='#444444' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='31666' id='5' name='Número de Fraudes' w='20000' x='60313' y='20556'>
+                <zone-style>
+                  <format attr='border-color' value='#444444' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='31666' id='6' name='Taxa de fraude' w='19187' x='80313' y='20556'>
+                <zone-style>
+                  <format attr='border-color' value='#444444' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='31666' id='23' param='horz' type-v2='layout-flow' w='20563' x='500' y='20556'>
+                <zone h='31666' id='24' name='Montante Total' w='20563' x='500' y='20556'>
+                  <layout-cache cell-count-w='1' type-h='cell' type-w='cell' />
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone h='31666' id='27' name='Montante de Fraudes' w='19750' x='40563' y='20556'>
+                <zone-style>
+                  <format attr='border-color' value='#444444' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+            </zone>
+          </zone>
+          <zone h='46889' id='16' name='Taxa de fraude por hora' w='56437' x='43063' y='52222'>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='4' />
+            </zone-style>
+          </zone>
+          <zone h='46889' id='15' name='Desempenho dos Modelos de Machine Learning' w='42563' x='500' y='52222'>
+            <zone-style>
+              <format attr='border-color' value='#444444' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='4' />
+            </zone-style>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#444444' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <layout-options>
+            <title>
+              <formatted-text>
+                <run bold='true' fontalignment='1' fontcolor='#ffffff' fontname='Benton Sans Book' fontsize='20'>Análise de Fraude em Cartões de Crédito e Análise Financeira</run>
+              </formatted-text>
+            </title>
+          </layout-options>
+          <size maxheight='2100' minheight='2100' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='33' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98222' id='32' param='vert' type-v2='layout-flow' w='99000' x='500' y='889'>
+                <zone fixed-size='169' h='19667' id='10' type-v2='title' w='99000' x='500' y='889'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='277' h='31666' id='24' is-fixed='true' name='Montante Total' w='20563' x='500' y='20556'>
+                  <layout-cache cell-count-w='1' type-h='cell' type-w='cell' />
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='277' h='31666' id='3' is-fixed='true' name='Total de transações' w='19500' x='21063' y='20556'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='277' h='31666' id='27' is-fixed='true' name='Montante de Fraudes' w='19750' x='40563' y='20556'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='277' h='31666' id='5' is-fixed='true' name='Número de Fraudes' w='20000' x='60313' y='20556'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='277' h='31666' id='6' is-fixed='true' name='Taxa de fraude' w='19187' x='80313' y='20556'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='46889' id='15' is-fixed='true' name='Desempenho dos Modelos de Machine Learning' w='42563' x='500' y='52222'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='46889' id='16' is-fixed='true' name='Taxa de fraude por hora' w='56437' x='43063' y='52222'>
+                  <zone-style>
+                    <format attr='border-color' value='#444444' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#444444' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{1BFC2339-A139-4159-8BF2-3D610475A807}' />
+    </dashboard>
+  </dashboards>
+  <windows saved-dpi-scale-factor='1.25' source-height='115'>
+    <window class='dashboard' maximized='true' name='Credit Fraud Detection &amp; Financial Analytics'>
+      <viewpoints>
+        <viewpoint name='Desempenho dos Modelos de Machine Learning'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Montante Total'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Montante de Fraudes'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Número de Fraudes'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Taxa de fraude'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Taxa de fraude por hora'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Total de transações'>
+          <zoom type='entire-view' />
+        </viewpoint>
+      </viewpoints>
+      <active id='5' />
+      <device-preview visible='true' />
+      <simple-id uuid='{C3DFCAE7-4235-474D-AA7B-FD23B0A0D390}' />
+    </window>
+    <window class='worksheet' name='Montante Total'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.1uwl81q0ehq6te15po8e011t18ri].[none:Valor:qk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{4EFD2BBD-A682-4EA5-941D-CF53C9588726}' />
+    </window>
+    <window class='worksheet' name='Total de transações'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{5DE7AD31-C905-484F-A506-4D468258CF50}' />
+    </window>
+    <window class='worksheet' name='Número de Fraudes'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{A52DA8B1-C36A-407E-82FC-35C53F61B7A9}' />
+    </window>
+    <window class='worksheet' name='Taxa de fraude'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{406A7880-A91A-4849-A84F-137667DFE7D4}' />
+    </window>
+    <window class='worksheet' name='Montante de Fraudes'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.07oyntq0w4ils710y8efy01msc8c].[none:Class:qk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{DDCCE7D7-2DE4-46A2-A494-48A7EFE2648E}' />
+    </window>
+    <window class='worksheet' name='Desempenho dos Modelos de Machine Learning'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0eoc6lc0tqsl891d64c6s0p0kmys].[none:Modelo:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{9FE349CD-D301-461A-BAD2-FADB5BADE9F6}' />
+    </window>
+    <window class='worksheet' name='Taxa de fraude por hora'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{459B8C15-E702-4808-9C8E-D0612B33DD8D}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Credit Fraud Detection &amp; Financial Analytics' width='192'>
+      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
+      AElFTkSuQmCC
+    </thumbnail>
+    <thumbnail height='192' name='Desempenho dos Modelos de Machine Learning' width='192'>
+      iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAACXBIWXMAABJ0AAASdAHeZh94
+      AAAULklEQVR4nO3d6W8b+X3H8fdveEkiJVH3LcuSLa1tWbbXm/UeSXNs+qht0AMpUAQI2iIP
+      8rTPij4q0P4LvR4ULQoEaJG0aJJum2wOJ7veddYbr9e2rFuyDuq+eIikeMz8+kC2s4lFe9dD
+      DknP9wUYsGSS8yU9H85vZn6H0lprhHAhpZQyyl2EEOXkffiXVCpFNpst+gZyuRw+n6/orytE
+      MahSN4Gi0SjhcLiUmxDimdhuAuWzKT545zqpBz9b2QNufXiL6YWVIpQnROnZOwdQXppDQfIP
+      ftxcWmXg/AU8mQNy9msTouRsBcDr8+MxFABaaxQWWoNlyYUlUR28T39IYan4HjvpJKn5JXxm
+      mhMDA0xP36OuoRk57XWPrcg8U0vbXL40ysLsPJmsxdDpfhbur3Hxwln29+O0tjSVu8xjFekk
+      WJNOZ6itrXnsX+Qk+Hln8sM33+KlsR4mthp5Zaybd6/+BDMQZKjVRyRdR1/fCfo7GlHlLvU3
+      FPE+gDp25xcuoKHGZ3Hj9gLhxgD5g22Mhh5eHOlneSdLYnuF6Zs/Z2Y9We5Kj+XKG2G5wwTv
+      XXubjb0E26sLvHPtFyQzOSZuf0ginSO6v4/cIP+kNOl0llCojmQyxfjENBcvnaOps5+W+hqG
+      Tw+BtjAr9PN05X2AO+/8hMYzlxm/8QGvvXIZT3aLm3cXoGEQld+lPtjMixdeQKlKO2hXJq01
+      pmni9R5/SmlZFsownucmUHUJNTVw+/p7+EKN+FWGn7zzEe0D5/AdbpBLJ9lYXeb6h/fKXWbV
+      UEoV3PkBjArc+R+ydRWoWiVicerDDURjcWbn7tPR1c7uXpKx4T7WUgZLU9NkMplyl1kW2YX7
+      bP7N35a7DAB6/uHvMGpKe27pygBceP0Ncrncg28tTT5v4fMdfRRh4IWBfpThyoMj2rLQ6XS5
+      yzjiwHmDKwMAfKyDnsLn+/Wd3fB4nC9IlMVzEYD1v/wrzP39cpdB059+neCrr5a7DPEp2ApA
+      fHuVmZUt/LX1jJ05xcFWhMn1fQxLcenSqGPXWK1EHCsWc2hrhems9ICqNrYCsBdPMHr+IosL
+      0wD4anzkDjP4A7WgNXnTxDRN8vn8U17Jnkq5xGw58F5LzTTNcpfwSD6fxyjx52krAF4glc2S
+      y+bI53Nsrm0xPHaRrZlxcloR8HrxeDxPvERWDJVyud5w4L2WmllB5z9erxejxJ+nrVZKz8kh
+      9lcX6eofZG5mhq6hYfaX52ho78HvzosoosrYipcyfAwNjwCaloazKKU4PfJCkUoTovSKdHxR
+      FdMMEeLTkIaKcDUJgHA1CYBwNQmAcLUnBmDu/jL7sbhTtQjhuGMDYJomm9u7/Ohn1/n7f/53
+      ohIC8ZwqeAT4zvffYnp+kT/4nTcIBPxO1iSEY469D5A+zHBp9Ax93Z2cHRlyuiYhHHNsAELB
+      Ol57+aLTtQjhOLkKJFytYFcIbeX51r/8IwTCnB67wpWx0489xswccG96nuaOXno7WgCLmYl7
+      eOvbGOzrLGXdQhTFk/sCeWsZGRmhrfX4aU0iKxEGR0ZZnp+Gjhb2F2fIh9rpam54NK+O1hrL
+      sopeeEV6Dt6rpkIGV+DMvlO4CaQMupuDvP3Ou8RTxy+cYcHR5LgPesIdpjMYXoPF6Uky1tF8
+      MFrrkv+plP8zJ95ryf9U0MTGllXi/YYnNYHMDNtpL9/4sz/hRz//kLFTPY89prO9hbmpCfzB
+      RpYXF+gYGGRrZglPTQifofAoD4Zh4Cn1IIsK6YmqnHivJWZU0GwYHo9R8gkKCgZAeQK0N/i4
+      evUap0avHPuY2oY2RkdbQUEiljgaGzx27uj5FbJTCvEkBQMwPzeP1+tFeUDpwuMyH04f2NDY
+      8PAXxa1QiBIqeLzr7u6mubOPGtJkqnuctxAFFQxATcDH5PgviatGdpannaxJCMcUbAIZHh8v
+      XnqZhrZusnlp1ojnU8EA3L17l8XpW2zGfsGZy5+lu70yl7gRwo6CTaDRc2dp6RvhG3/+NXQq
+      4WRNQjim8J1gpVidm+C76yuEOmWqE/F8ekIADE70dxPXjXQ2BR0sSQjnFGwCafOQlZ04RirB
+      zMyckzUJ4ZiCAVCeGs4NDZABXv/8Zx0sSQjnFO74oS1u3rrLiy9/hvpAdU/4KkQhBQNgmTnq
+      any8+/bbzC6vH/+Y3CGT98bZ3P3V3PzZ1D7zSxvFr1SIEigYgP/5r/9AK+gcusDY8IljH7O6
+      skTXyWG2NyIPfqNZWFgkFi//YhVCfBIF2zb7sQQtrW1cu/omjXVf4dypvscek7c0AZ8Xj+co
+      R1uLUxxYfuL7e+RMC6UtWSCjysgCGQ985Q+/Suowx6WXIdhw/F3gtuYws1OTeAN1rEWWae0Z
+      prk7y+z9NbyGQilZIKPauG2BjIKv3tzaQfNTnhxq7mQ03I4yFHu7+/h8HhS1nJGpVESVsB2v
+      hyOIWlqeFhchKk/ljH8TogwkAMLVJADC1SQAwtUkAMLVJADC1SQAwtUkAMLVJADC1SQAwtXs
+      BUBrDuIxcubDKaw1qYMEh9mc/cqEcICtAOxtLLO8scPk1AwA2VScjZ19Jscnqe5OwcItbHWG
+      i6fSDA6OsDh/FAB/XSP1/iiHoXoMrcmbpowHqDIyHuBTCHgM9qIxMpkch+kU+YNdlvbznB3s
+      QSmF1yvjAaqN28YD2GoCdZ0YQh3GGTx1mkgkglEbpi3kZX8/XimLtgjxRPbipTx09fYDmtCp
+      0yilOBGqL05lQjigSMcXVTHNECE+DbkPIFxNAiBcTQIgXE0CIFxNAiBcTQIgXM1WALSVZ2F2
+      mlgy8/AXLM3PshtLFqM2IUrOVgDWlxcItfeytHDUFyi2dh/d2Mn60gLWU54rRCWwFYCMadEQ
+      rMPn9wEQP8jT1hwi6PMhHaJFNbB1JzgcqmNmahITg93tTZpaG5i4cw8DGChOfUKUlK0ANHX0
+      09BqYngMNtY3aO7q4nK4HWUYSM8IUQ0eBSCVSpHNZp/5hWpra4lFo4/9Ppks/Qmx9frr6HS6
+      5Nt5mlS4kfwxn0E1MQ0D/dtfLncZAMSSSVQmU9JtKK1LO5wkGo0SDodLuQkhnolSStk6CTZz
+      GW5d/4CH3706n+b2rY+YW1otQnlClJ6tAFiWRcjvf3TFZ3Nxib5zY+hkXK4CiapgKwC+QC0+
+      769eQltaxgWIqmLrKlAqvsfWQZzk/DI1OkNffz+Tk+PUhsLFGmkjREkV6SRYk0ymCAaDj/2L
+      nASLSmX7JPhjL3Xszi9EpZPeoMLVJADC1SQAwraV+Qmu/uxt4ukcG0vTzEW2SUW3uX7jJjkz
+      x8bmTrlLLEgu1gibTCanlrl0vps7E6u0G5ss5XJs5mP0N3u5dmOc4dOn0FCR/cPkCCDs0ZqA
+      T3N7KkJ90MvAyUE8CsaGB7i/meEwusb4+z9mIpIod6XHkgAI2/L5PD6fh1z+kBu/uMH0+G1y
+      te20hYOcOzOCobz4fZUz5+jHSWc4YZvWGsuy8BSYWNeyrIrsIq+UUrbOAQ52N5haWqc21Mi5
+      4UFSO+tMru5gKC8Xxs7I4aWKaevTTUtuqMLPUQCW9cknTFYKpZw5YtgKwE40xuj5iywuTAPg
+      8RlkM1l8fgMcXB9AFF/q7jfLtm0V6KR2+K8d2ZatAHjQHOZy5HJ5TDPP9sY2p0bH2JmdIKcV
+      AYfWBxDPF4VybJ+x1UrpOTHA9soC7d39zE5P03ZikL3leWpbOvBL+0dUAVsxM7w1nB55AdC0
+      hc9gGAYjL7xQpNKEKL2idYYzjCr6yteajcgSu7Ek2cMDFpcjmJZmZ2uDnKnJZDKU+OKYqBCu
+      bJxHZj9iKeHjVG0D165fp6evhevvzBLP+mlu3cJjwUsvni93mcIBVfS1XTzzt2c5PIwxMTFH
+      wGsxfneexu5eVP6A3c019ne2uDuzWO4yhQNcGYDuoR5a23rJHcaIpTSvvv4SG5E4n3/1Ar09
+      XXgDDeztbJa7TOEAVzaBTl28wvLiIj2feYWATrO2HeNzn72IyqU5c7aD2FYEf317ucsUDnBl
+      AJTh5cTgqQc/hRhpajv6qy8EQFtXX3kKE457bgKQ2fhfzOR82bZf0/c1DH9z2bYvns1zEwAz
+      vUQ+frts29fWH5Vt2+LZufIkWIiHnhiAG7fGmZiZl5tC4rl1bACyuRxvX7/J939wlW9/9y02
+      tip3TKcQdhwbAL/Px/2lCJlsjr/45tfp6mg79slmNs298bus7zycEtxiYXqC+xG5hi6qw7En
+      wQfJFF94/TO8/OJ5GuoLT3i1urJM79ALRBZm6GoNE1uZJxdqo7+18deaTY40ocrdTNMOvU+X
+      cOqzPDYAoWAdoWDdU59sao3f68HwHB1Ikokkubo6pu7e4eyly3ixMB8Miim1cu98pmWiHXif
+      bqDRjuwzUPAyqMXi3Czp3NFaj01tnXS2Nj32qPaWJmanJvHVBFldWaJl4CSbMyt4a4J4DYVH
+      eRwbEJMtc29Uj8eDRwb+FIWTA2IKbEUT398nnjkayugLPr7zAwSbOjjf2AaGIrofJVDXyMUL
+      DQAyTbqoCgUDsDg/w2b8kLxpYtU0c6q/89hHqgffvE1ND0Iie76oIgXaDV5+74+/RqM/D0qT
+      OCj/AnRClELhhpa2aOrqx5tIkk7sOViSEM4pHADDy8UXX6G+1ks0LZf3xPOp4KUTbeW59t67
+      KI/F9fc+cLImIRxTMACG4eVkez3/+d8/5sLLLzlZkxCOKRgAy8qwFFmlobGZmTt3naxJCMcU
+      DIAy/LQ0hdndWKHr0egpIZ4vBQNw9/2rzK0luHDxHNH9fSdrEsIxBQMwvbLP73/5Etdu3ue1
+      y2edrEkIxxQMQEut5jtvXsOvY9y4M+NkTUI4puB9gC/97lf50lOenDnYZ3Juifrmdob6uwGI
+      70RY2Mpy8exgMesUoiRsdblb39xi+OwYS/PTQDdYWVY29lH4H60aYlmWI+sDlLs7tGVaaFkH
+      oSg02rE1Jez1OdUajUbroz9by4tYHi9bGzuY1jAew0ApVXDpnGIqdxc8ZRiOvE83UDizz4DN
+      APT0dDEzM0WwqY2F2Wn6h0boUCbNjbt4PUe7pFIK5UQP0TL3QlUKZ96nSzj1WdoKgK+2kXOj
+      jYAmnW7A51GAl57ujuJUJ0SJFW19gNramuK8lBAOkomxhKtJAISrSQCEq0kAhKtJAISrSQCE
+      q0kAhKtJAISrSQCEq0kAhKvZCoC2TBZmp4mnMo9+XlmcZ3M3hswkJKqBrQCsL88Tau9lcf5o
+      xFg+k6KhtZvNpfvIROGiGtjqDZoxLZqDdez5fQD4akNsT44T7urBozX5B2sDODIgxrJKvo0n
+      MfOmDIgpkqoZEBMO1jEzNYmpDXa3N9HJXRb3spwIpNHqaI5316wP4JX1AYqlAtYH+GSaOvtp
+      aDMxPAbraxt0DZzlywNFqkwIB9iO2cOha93dXbaLEcJpchlUuJoEQLiaBEC4mgRAuJoEQLia
+      BEC4mgRAuJqtAJiZA+7cuU1kc/foF1aW8dsfsRjZLEZtQpScrQBEViIMjowS3z3a4bfuL9A5
+      cp5MfBfpFSOqga0AWIDHUI/m5cyZ4PMqPCjK2zVNiE/GVgA621uYm5rAEwixvLhAS08XC/fu
+      kfPW4CtWhUKUkK2+QLUNbYyOtoKCRCxBINjAxbFRoPzTlQvxSSj9YGWJVCpFNpst+gaSySTB
+      YLDor/ubzPQqOp8o+XYK8QRPooxA2bZfbPnEVNm2rQw/nmDpVxhqampSjwJQKtFolHA4XMpN
+      CPFMlFLK1jlAJhnj7R/+lIffu/nkLu9/cIvbE7MyJlhUBVsBCAQb6e9se7Szb0R2OXf5IvWG
+      Sa4IxQlRakW7E2yaJjV+TSKZI5PLyy1mURVsXQVKxfeIa5PD+SV05oBTwyMsLczS2NFtf6iZ
+      EA4o0kmwxrI0xjED0+UkWFQq2yfBH3upY3d+4Q7azBNZXuYwezQbVDwaJW9Z7G5vkjc1mUym
+      7Os4FyJ7rbBt/P1rbB+k+NnP3yWXjvGtf/031tdmuXFrmg/HJ7g9Pl3uEguSAAjbGpuCzN6b
+      wKip4+aNX3Jm9BzaWwf5NNvrEWI7W4zPLZe7zGNJAIRtK5Fdrrz+Gpn9LWobGtheW2Y7YfBb
+      r47R19uBpybM3vZ6ucs8ltwJFrblDg9YWFyhtfsELQ11pJMHeGvqsDJJjECIvY1lasKdNAYr
+      q6uIUkq6Qgj3UkopuVwvHjMb2eXbVyfKWsMbLw1y5UxPybdjLwBas7e7QzDcTMDrATTR3R38
+      wUbqavzFqVA4Lpo45P3J1bLWcO5kmyPbsRWAnbVFojkfkY1pxkbPEosssGHVcbg8xflLY3iK
+      VWWRZZJRxifnWJhb4nNfvMidO2ucHB5ib2mCjL+F3rCftpMj1AfkAPm8s/U/fHCYoffEAIvz
+      SQBqG+vZubtIoLYO5fD6AJ+GJxBi7PwwWzsJDrfWSeWzmFqRyJqYqTXm4j7ipp/RkZPlLrUs
+      TKv8y5tYluXIfmNvRJjPy+bWFoeZPKmDBDtrO/SfGmI/skReK/wOrg/waU18eIvRK6/QUWdw
+      YtTPm9/7P9740mvcvjdN8jBPIraN13u63GWWhcco/7HbMAxH9htbW+joG2Rne5u24WE2Vpc5
+      cXqEve1tGk+P4K/wOww1rX30hmuJbi5ze3KOgXPnCdQE6O0fQB9G2TyQYf1uYC9iyqC1vQPQ
+      nBwcRClFW0dncSorscHBoyF3TZ39fKGz/9Hve7trgQ76ylSXcFaRjjHq4cwoZfPWB/NYZexw
+      1RSq4crZ3rJtXzybymucP6N/+t5N8mb5mi1nTrRKAKpQhbfUhSgtCYBwNQmAcDUJgHC1Jwbg
+      5u0JZuYXK3Y4mxB2HRuAbC7Hex98xHd/8FO+9Z032djacbouIRzx/8zCqc0NQmWSAAAAAElF
+      TkSuQmCC
+    </thumbnail>
+    <thumbnail height='49' name='Montante Total' width='192'>
+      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
+      QmCC
+    </thumbnail>
+    <thumbnail height='23' name='Montante de Fraudes' width='192'>
+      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
+    </thumbnail>
+    <thumbnail height='59' name='Número de Fraudes' width='84'>
+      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
+    </thumbnail>
+    <thumbnail height='59' name='Taxa de fraude' width='184'>
+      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
+    </thumbnail>
+    <thumbnail height='192' name='Taxa de fraude por hora' width='192'>
+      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
+      beb7/97hcKnagokAAAAAAElFTkSuQmCC
+    </thumbnail>
+    <thumbnail height='59' name='Total de transações' width='184'>
+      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
+      aWSBy5g0/wWZagNdgnKUiwAAAABJRU5ErkJggg==
+    </thumbnail>
+  </thumbnails>
+</workbook>

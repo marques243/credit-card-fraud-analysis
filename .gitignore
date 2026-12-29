@@ -1,0 +1,5 @@
+data/raw/
+data/cleaned/creditcard_cleaned.csv
+tableau/~*.twb
+documentation/desktop.ini
+tableau/~*
